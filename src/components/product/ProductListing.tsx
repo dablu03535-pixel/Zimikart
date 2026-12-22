@@ -149,7 +149,6 @@ export function ProductListing({ title, subtitle, fixedCategory, query, categori
     if (filters.rating) out.minRating = Number(filters.rating);
     if (filters.stock) out.inStockOnly = true;
     return out;
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [sort, query, filters.category, filters.min, filters.max, filters.rating, filters.stock]);
 
   const { state, reload } = useAsync(() => catalogService.getProducts(q), [JSON.stringify(q)]);

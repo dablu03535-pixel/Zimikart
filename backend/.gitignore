@@ -1,0 +1,18 @@
+.env
+.env.*
+!.env.example
+/vendor/
+/storage/logs/*
+
+.en
+
+/storage/rate-limits/
+
+# Local backup files - never commit
+*.before-*
+*.backup
+*.safe
+*.stable
+
+# Local database backups - never commit
+/backups/
